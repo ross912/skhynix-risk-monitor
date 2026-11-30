@@ -973,14 +973,14 @@
   },
   {
     "date": "2026-11-30",
-    "generated_at": "2026-11-30T07:54:33+00:00",
-    "price": 1239000.0,
+    "generated_at": "2026-11-30T20:52:06+00:00",
+    "price": 1249000.0,
     "status_counts": {
       "alert": 5,
-      "watch": 5,
+      "watch": 4,
       "neutral": 1,
-      "support": 7
+      "support": 8
     },
-    "adr_premium_pct": 28.75
+    "adr_premium_pct": 37.16
   }
 ]
