@@ -1021,14 +1021,14 @@
   },
   {
     "date": "2026-12-04",
-    "generated_at": "2026-12-04T06:57:10+00:00",
-    "price": 1253000.0,
+    "generated_at": "2026-12-04T15:41:14+00:00",
+    "price": 1268000.0,
     "status_counts": {
-      "alert": 6,
-      "watch": 4,
-      "neutral": 2,
-      "support": 6
+      "alert": 7,
+      "watch": 6,
+      "neutral": 1,
+      "support": 4
     },
-    "adr_premium_pct": 48.1
+    "adr_premium_pct": 36.23
   }
 ]
