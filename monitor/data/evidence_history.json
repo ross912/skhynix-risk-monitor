@@ -1033,14 +1033,14 @@
   },
   {
     "date": "2026-12-07",
-    "generated_at": "2026-12-07T00:34:01+00:00",
-    "price": 1231000.0,
+    "generated_at": "2026-12-07T08:51:12+00:00",
+    "price": 1235000.0,
     "status_counts": {
       "alert": 7,
       "watch": 5,
       "neutral": 2,
       "support": 4
     },
-    "adr_premium_pct": 41.87
+    "adr_premium_pct": 41.41
   }
 ]
