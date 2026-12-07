@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-06T18:33:41+00:00",
-  "generated_at_seoul": "2026-12-07T03:33:41+09:00",
+  "generated_at": "2026-12-07T00:34:01+00:00",
+  "generated_at_seoul": "2026-12-07T09:34:01+09:00",
   "trigger": "github-actions",
   "summary": {
     "status_counts": {
@@ -17,19 +17,19 @@
     "key_risks": [
       {
         "label": "200日趋势距离",
-        "display": "-17.9%",
+        "display": "-20.4%",
         "status": "alert",
         "interpretation": "趋势破位和极端偏离分开观察，不把上涨本身视为风险。"
       },
       {
         "label": "距52周高点",
-        "display": "-56.6%",
+        "display": "-57.8%",
         "status": "alert",
         "interpretation": "衡量当前价格处在一年周期的哪个位置。"
       },
       {
         "label": "EWMA年化波动率",
-        "display": "94.1%",
+        "display": "92.0%",
         "status": "alert",
         "interpretation": "近期收益率获得更高权重，适合捕捉财报后波动跃迁。"
       },
@@ -49,7 +49,7 @@
     "offsets": [
       {
         "label": "平均目标价空间",
-        "display": "+152.8%",
+        "display": "+160.4%",
         "status": "support",
         "interpretation": "目标价只能作为预期温度计，不能替代内在价值。"
       },
@@ -71,15 +71,15 @@
     "krx": {
       "symbol": "000660",
       "name": "SK하이닉스",
-      "price": 1268000.0,
-      "previous_close_change": -69000.0,
-      "change_pct": -5.16,
-      "open": 1387000.0,
-      "high": 1431000.0,
-      "low": 1245000.0,
-      "volume": 5699709.0,
-      "market_status": "CLOSE",
-      "traded_at": "2026-12-04T20:00:00+09:00",
+      "price": 1231000.0,
+      "previous_close_change": -22000.0,
+      "change_pct": -1.76,
+      "open": 1280000.0,
+      "high": 1285000.0,
+      "low": 1229000.0,
+      "volume": 620108.0,
+      "market_status": "OPEN",
+      "traded_at": "2026-12-07T09:34:01.178659+09:00",
       "exchange": "KOSPI"
     },
     "adr": {
@@ -99,10 +99,10 @@
       "traded_at": "2026-12-04T16:00:00+00:00",
       "base": "USD"
     },
-    "adr_parity_usd": 96.07,
-    "adr_premium_pct": 37.73,
-    "adr_premium_change_pct_points": 0.0,
-    "overnight_spread_pct_points": -0.61,
+    "adr_parity_usd": 93.27,
+    "adr_premium_pct": 41.87,
+    "adr_premium_change_pct_points": 4.14,
+    "overnight_spread_pct_points": -4.01,
     "nvidia": {
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
@@ -137,28 +137,28 @@
       "delay_name": "실시간"
     },
     "samsung": {
-      "price": 190900.0,
-      "change_pct": -4.55,
-      "traded_at": "20261204"
+      "price": 187900.0,
+      "change_pct": -1.57,
+      "traded_at": "20261207"
     }
   },
   "technicals": {
-    "sma20": 1177200.0,
-    "sma60": 1441600.0,
-    "sma120": 1694066.67,
-    "sma200": 1545370.0,
-    "rsi14": 60.22,
-    "ewma_volatility_pct": 94.15,
+    "sma20": 1183000.0,
+    "sma60": 1432233.33,
+    "sma120": 1686408.33,
+    "sma200": 1547145.0,
+    "rsi14": 58.7,
+    "ewma_volatility_pct": 92.0,
     "var95_pct": 10.04,
     "cvar95_pct": 12.6,
-    "drawdown_52w_pct": -56.56,
+    "drawdown_52w_pct": -57.83,
     "max_drawdown_1y_pct": -65.26,
     "high_52w": 2919000.0,
-    "low_52w": 519000.0,
-    "momentum_20d_pct": 7.82,
-    "momentum_60d_pct": -28.88,
-    "volume_ratio_20d": 1.43,
-    "beta_120d": 1.55,
+    "low_52w": 524000.0,
+    "momentum_20d_pct": 10.4,
+    "momentum_60d_pct": -31.34,
+    "volume_ratio_20d": 0.16,
+    "beta_120d": 1.56,
     "correlation_kospi_120d": 0.94
   },
   "pillars": {
@@ -223,8 +223,8 @@
       "id": "trend_200d",
       "pillar": "market_regime",
       "label": "200日趋势距离",
-      "value": 82.0515,
-      "display": "-17.9%",
+      "value": 79.5659,
+      "display": "-20.4%",
       "status": "alert",
       "threshold": "低于200日线10%触发警戒；高于50%提示过热",
       "interpretation": "趋势破位和极端偏离分开观察，不把上涨本身视为风险。"
@@ -233,8 +233,8 @@
       "id": "drawdown_52w",
       "pillar": "market_regime",
       "label": "距52周高点",
-      "value": -56.5605,
-      "display": "-56.6%",
+      "value": -57.828,
+      "display": "-57.8%",
       "status": "alert",
       "threshold": "回撤超过20%进入注意，超过35%触发警戒",
       "interpretation": "衡量当前价格处在一年周期的哪个位置。"
@@ -243,8 +243,8 @@
       "id": "ewma_vol",
       "pillar": "market_regime",
       "label": "EWMA年化波动率",
-      "value": 94.147,
-      "display": "94.1%",
+      "value": 92.0023,
+      "display": "92.0%",
       "status": "alert",
       "threshold": "50%以上进入注意，80%以上触发警戒；RiskMetrics λ=0.94",
       "interpretation": "近期收益率获得更高权重，适合捕捉财报后波动跃迁。"
@@ -253,8 +253,8 @@
       "id": "rsi14",
       "pillar": "market_regime",
       "label": "RSI 14",
-      "value": 60.218,
-      "display": "60.2",
+      "value": 58.6985,
+      "display": "58.7",
       "status": "neutral",
       "threshold": "低于20或高于80触发警戒；30/70为注意线",
       "interpretation": "极端超买和超卖都意味着一年期投资者需要控制入场节奏。"
@@ -293,8 +293,8 @@
       "id": "target_upside",
       "pillar": "expectations",
       "label": "平均目标价空间",
-      "value": 152.8041,
-      "display": "+152.8%",
+      "value": 160.4026,
+      "display": "+160.4%",
       "status": "support",
       "threshold": "平均目标价低于现价警戒；空间不足20%时注意",
       "interpretation": "目标价只能作为预期温度计，不能替代内在价值。"
@@ -313,8 +313,8 @@
       "id": "adr_premium",
       "pillar": "cross_market",
       "label": "ADR相对韩股平价",
-      "value": 37.7307,
-      "display": "+37.7%",
+      "value": 41.8705,
+      "display": "+41.9%",
       "status": "neutral",
       "threshold": "正股视角：折价超过5%或单次溢价收窄3个百分点时注意；折价10%以上警戒",
       "interpretation": "按1股普通股对应10份ADS换算。正溢价仅表示美国时段需求或时差，不是韩股的直接下跌信号。"
@@ -343,8 +343,8 @@
       "id": "samsung_peer",
       "pillar": "ai_memory_cycle",
       "label": "三星电子同步性",
-      "value": -4.55,
-      "display": "-4.55%",
+      "value": -1.5715,
+      "display": "-1.57%",
       "status": "watch",
       "threshold": "韩国存储同业跌幅超过5%触发警戒",
       "interpretation": "区分海力士个股问题与韩国存储板块共同波动。"
@@ -402,12 +402,6 @@
   ],
   "chart": {
     "price": [
-      {
-        "date": "20251113",
-        "close": 612000.0,
-        "sma60": 396916.67,
-        "sma200": 274320.5
-      },
       {
         "date": "20251114",
         "close": 560000.0,
@@ -1961,6 +1955,12 @@
         "close": 1268000.0,
         "sma60": 1441600.0,
         "sma200": 1545370.0
+      },
+      {
+        "date": "20261207",
+        "close": 1231000.0,
+        "sma60": 1432233.33,
+        "sma200": 1547145.0
       }
     ],
     "evidence_history": [
@@ -2995,12 +2995,24 @@
           "support": 4
         },
         "adr_premium_pct": 37.73
+      },
+      {
+        "date": "2026-12-07",
+        "generated_at": "2026-12-07T00:34:01+00:00",
+        "price": 1231000.0,
+        "status_counts": {
+          "alert": 7,
+          "watch": 5,
+          "neutral": 2,
+          "support": 4
+        },
+        "adr_premium_pct": 41.87
       }
     ]
   },
   "slow_factors": {
     "as_of": "2026-07-31",
-    "age_days": 128,
+    "age_days": 129,
     "market_consensus": {
       "revenue_2027_trn_krw": 533.9,
       "operating_profit_2027_trn_krw": 418.6,
@@ -3232,51 +3244,51 @@
     "sources": {
       "fx": {
         "status": "fresh",
-        "fetched_at": "2026-12-06T18:33:40+00:00",
+        "fetched_at": "2026-12-07T00:34:00+00:00",
         "error": null
       },
       "nvidia": {
         "status": "fresh",
-        "fetched_at": "2026-12-06T18:33:40+00:00",
-        "error": null
-      },
-      "krx_quote": {
-        "status": "fresh",
-        "fetched_at": "2026-12-06T18:33:40+00:00",
+        "fetched_at": "2026-12-07T00:34:00+00:00",
         "error": null
       },
       "sox": {
         "status": "fresh",
-        "fetched_at": "2026-12-06T18:33:40+00:00",
+        "fetched_at": "2026-12-07T00:34:00+00:00",
         "error": null
       },
       "micron": {
         "status": "fresh",
-        "fetched_at": "2026-12-06T18:33:40+00:00",
+        "fetched_at": "2026-12-07T00:34:00+00:00",
         "error": null
       },
       "adr": {
         "status": "fresh",
-        "fetched_at": "2026-12-06T18:33:40+00:00",
+        "fetched_at": "2026-12-07T00:34:00+00:00",
+        "error": null
+      },
+      "krx_quote": {
+        "status": "fresh",
+        "fetched_at": "2026-12-07T00:34:00+00:00",
         "error": null
       },
       "samsung_history": {
         "status": "fresh",
-        "fetched_at": "2026-12-06T18:33:40+00:00",
+        "fetched_at": "2026-12-07T00:34:00+00:00",
         "error": null
       },
       "krx_history": {
         "status": "fresh",
-        "fetched_at": "2026-12-06T18:33:40+00:00",
+        "fetched_at": "2026-12-07T00:34:00+00:00",
         "error": null
       },
       "kospi_history": {
         "status": "fresh",
-        "fetched_at": "2026-12-06T18:33:40+00:00",
+        "fetched_at": "2026-12-07T00:34:00+00:00",
         "error": null
       }
     },
-    "slow_data_age_days": 128,
+    "slow_data_age_days": 129,
     "next_scheduled_refresh": "2026-12-07T16:40+09:00",
     "policy": "韩国交易时段每15分钟检查，韩国收盘后每日固化；慢变量按财报与产业数据更新。",
     "source_urls": {
