@@ -1,71 +1,63 @@
 {
   "sox": {
-    "fetched_at": "2026-12-10T07:28:14+00:00",
+    "fetched_at": "2026-12-11T00:30:50+00:00",
     "data": {
       "symbol": ".SOX",
       "name": "PHLX SEMICONDUCTOR S",
-      "price": 9228.14,
-      "change": 294.32,
-      "change_pct": 3.29,
-      "traded_at": "2026-12-09T17:15:59-05:00",
+      "price": 8794.95,
+      "change": -433.2,
+      "change_pct": -4.69,
+      "traded_at": "2026-12-10T17:15:59-05:00",
       "market_status": "CLOSE",
       "exchange": "NASDAQ Stock Exchange",
       "delay_name": "실시간"
     }
   },
   "micron": {
-    "fetched_at": "2026-12-10T07:28:14+00:00",
+    "fetched_at": "2026-12-11T00:30:50+00:00",
     "data": {
       "symbol": "MU",
       "name": "Micron Technology  Inc.",
-      "price": 739.08,
-      "change": 73.93,
-      "change_pct": 11.11,
-      "traded_at": "2026-12-09T16:00:00-05:00",
+      "price": 709.77,
+      "change": -29.31,
+      "change_pct": -3.97,
+      "traded_at": "2026-12-10T16:00:00-05:00",
       "market_status": "CLOSE",
       "exchange": "NASDAQ Stock Exchange",
       "delay_name": "실시간"
     }
   },
   "adr": {
-    "fetched_at": "2026-12-10T07:28:14+00:00",
+    "fetched_at": "2026-12-11T00:30:50+00:00",
     "data": {
       "symbol": "SKHY",
       "name": "SK hynix Inc. ADR",
-      "price": 133.79,
-      "change": 6.04,
-      "change_pct": 4.73,
-      "traded_at": "2026-12-09T16:00:00-05:00",
+      "price": 124.62,
+      "change": -9.17,
+      "change_pct": -6.85,
+      "traded_at": "2026-12-10T16:00:00-05:00",
       "market_status": "CLOSE",
       "exchange": "NASDAQ Stock Exchange",
       "delay_name": "실시간"
     }
   },
   "nvidia": {
-    "fetched_at": "2026-12-10T07:28:14+00:00",
+    "fetched_at": "2026-12-11T00:30:50+00:00",
     "data": {
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
-      "price": 132.82,
-      "change": 2.96,
-      "change_pct": 2.28,
-      "traded_at": "2026-12-09T16:00:00-05:00",
+      "price": 125.57,
+      "change": -7.25,
+      "change_pct": -5.46,
+      "traded_at": "2026-12-10T16:00:00-05:00",
       "market_status": "CLOSE",
       "exchange": "NASDAQ Stock Exchange",
       "delay_name": "실시간"
     }
   },
   "samsung_history": {
-    "fetched_at": "2026-12-10T07:28:14+00:00",
+    "fetched_at": "2026-12-11T00:30:50+00:00",
     "data": [
-      {
-        "date": "20240527",
-        "open": 75300.0,
-        "high": 78200.0,
-        "low": 74000.0,
-        "close": 77200.0,
-        "volume": 43825202.0
-      },
       {
         "date": "20240528",
         "open": 76500.0,
@@ -5015,22 +5007,22 @@
         "open": 190000.0,
         "high": 191700.0,
         "low": 184100.0,
-        "close": 187100.0,
-        "volume": 24676110.0
+        "close": 186700.0,
+        "volume": 25155133.0
+      },
+      {
+        "date": "20261211",
+        "open": 178300.0,
+        "high": 179000.0,
+        "low": 177000.0,
+        "close": 178300.0,
+        "volume": 2788055.0
       }
     ]
   },
   "krx_history": {
-    "fetched_at": "2026-12-10T07:28:14+00:00",
+    "fetched_at": "2026-12-11T00:30:50+00:00",
     "data": [
-      {
-        "date": "20240527",
-        "open": 203500.0,
-        "high": 209000.0,
-        "low": 199100.0,
-        "close": 201500.0,
-        "volume": 4774882.0
-      },
       {
         "date": "20240528",
         "open": 202500.0,
@@ -9980,22 +9972,22 @@
         "open": 1298000.0,
         "high": 1312000.0,
         "low": 1250000.0,
-        "close": 1264000.0,
-        "volume": 3143317.0
+        "close": 1253000.0,
+        "volume": 3310399.0
+      },
+      {
+        "date": "20261211",
+        "open": 1189000.0,
+        "high": 1193000.0,
+        "low": 1175000.0,
+        "close": 1188000.0,
+        "volume": 492301.0
       }
     ]
   },
   "kospi_history": {
-    "fetched_at": "2026-12-10T07:28:14+00:00",
+    "fetched_at": "2026-12-11T00:30:50+00:00",
     "data": [
-      {
-        "date": "20240527",
-        "open": 2697.16,
-        "high": 2725.08,
-        "low": 2693.66,
-        "close": 2722.99,
-        "volume": 556710.0
-      },
       {
         "date": "20240528",
         "open": 2715.52,
@@ -14946,33 +14938,41 @@
         "high": 5445.97,
         "low": 5292.49,
         "close": 5351.09,
-        "volume": 249755.0
+        "volume": 260332.0
+      },
+      {
+        "date": "20261211",
+        "open": 5139.76,
+        "high": 5152.92,
+        "low": 5109.02,
+        "close": 5152.69,
+        "volume": 34914.0
       }
     ]
   },
   "fx": {
-    "fetched_at": "2026-12-10T07:28:14+00:00",
+    "fetched_at": "2026-12-11T00:30:50+00:00",
     "data": {
       "symbol": "USDKRW",
-      "price": 1319.41,
-      "traded_at": "2026-12-09T16:00:00+00:00",
+      "price": 1322.24,
+      "traded_at": "2026-12-10T16:00:00+00:00",
       "base": "USD"
     }
   },
   "krx_quote": {
-    "fetched_at": "2026-12-10T07:28:14+00:00",
+    "fetched_at": "2026-12-11T00:30:50+00:00",
     "data": {
       "symbol": "000660",
       "name": "SK하이닉스",
-      "price": 1264000.0,
-      "previous_close_change": 35000.0,
-      "change_pct": 2.85,
-      "open": 1298000.0,
-      "high": 1312000.0,
-      "low": 1250000.0,
-      "volume": 3143445.0,
+      "price": 1183000.0,
+      "previous_close_change": -85000.0,
+      "change_pct": -6.7,
+      "open": 1189000.0,
+      "high": 1193000.0,
+      "low": 1175000.0,
+      "volume": 501854.0,
       "market_status": "OPEN",
-      "traded_at": "2026-12-10T16:28:15.381064+09:00",
+      "traded_at": "2026-12-11T09:30:51.149977+09:00",
       "exchange": "KOSPI"
     }
   }
