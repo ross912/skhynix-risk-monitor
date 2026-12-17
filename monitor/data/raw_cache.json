@@ -1,62 +1,62 @@
 {
   "sox": {
-    "fetched_at": "2026-12-17T20:46:43+00:00",
+    "fetched_at": "2026-12-17T23:56:10+00:00",
     "data": {
       "symbol": ".SOX",
       "name": "PHLX SEMICONDUCTOR S",
-      "price": 10090.14,
-      "change": 720.21,
-      "change_pct": 7.69,
-      "traded_at": "2026-12-17T15:46:43-05:00",
-      "market_status": "OPEN",
+      "price": 10180.03,
+      "change": 810.1,
+      "change_pct": 8.65,
+      "traded_at": "2026-12-17T17:15:59-05:00",
+      "market_status": "CLOSE",
       "exchange": "NASDAQ Stock Exchange",
       "delay_name": "실시간"
     }
   },
   "micron": {
-    "fetched_at": "2026-12-17T20:46:43+00:00",
+    "fetched_at": "2026-12-17T23:56:10+00:00",
     "data": {
       "symbol": "MU",
       "name": "Micron Technology  Inc.",
-      "price": 841.13,
-      "change": 39.34,
-      "change_pct": 4.91,
-      "traded_at": "2026-12-17T15:46:43-05:00",
-      "market_status": "OPEN",
+      "price": 859.81,
+      "change": 58.02,
+      "change_pct": 7.24,
+      "traded_at": "2026-12-17T16:00:00-05:00",
+      "market_status": "CLOSE",
       "exchange": "NASDAQ Stock Exchange",
       "delay_name": "실시간"
     }
   },
   "adr": {
-    "fetched_at": "2026-12-17T20:46:43+00:00",
+    "fetched_at": "2026-12-17T23:56:10+00:00",
     "data": {
       "symbol": "SKHY",
       "name": "SK hynix Inc. ADR",
-      "price": 135.45,
-      "change": 7.1,
-      "change_pct": 5.53,
-      "traded_at": "2026-12-17T15:46:43-05:00",
-      "market_status": "OPEN",
+      "price": 136.82,
+      "change": 8.47,
+      "change_pct": 6.6,
+      "traded_at": "2026-12-17T16:00:00-05:00",
+      "market_status": "CLOSE",
       "exchange": "NASDAQ Stock Exchange",
       "delay_name": "실시간"
     }
   },
   "nvidia": {
-    "fetched_at": "2026-12-17T20:46:43+00:00",
+    "fetched_at": "2026-12-17T23:56:10+00:00",
     "data": {
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
-      "price": 137.78,
-      "change": 14.5,
-      "change_pct": 11.76,
-      "traded_at": "2026-12-17T15:46:43-05:00",
-      "market_status": "OPEN",
+      "price": 137.77,
+      "change": 14.49,
+      "change_pct": 11.75,
+      "traded_at": "2026-12-17T16:00:00-05:00",
+      "market_status": "CLOSE",
       "exchange": "NASDAQ Stock Exchange",
       "delay_name": "실시간"
     }
   },
   "samsung_history": {
-    "fetched_at": "2026-12-17T20:46:43+00:00",
+    "fetched_at": "2026-12-17T23:56:10+00:00",
     "data": [
       {
         "date": "20240603",
@@ -5016,12 +5016,12 @@
         "high": 181000.0,
         "low": 176200.0,
         "close": 180800.0,
-        "volume": 17538816.0
+        "volume": 17556721.0
       }
     ]
   },
   "krx_history": {
-    "fetched_at": "2026-12-17T20:46:43+00:00",
+    "fetched_at": "2026-12-17T23:56:10+00:00",
     "data": [
       {
         "date": "20240603",
@@ -9986,7 +9986,7 @@
     ]
   },
   "kospi_history": {
-    "fetched_at": "2026-12-17T20:46:43+00:00",
+    "fetched_at": "2026-12-17T23:56:10+00:00",
     "data": [
       {
         "date": "20240603",
@@ -14951,7 +14951,7 @@
     ]
   },
   "fx": {
-    "fetched_at": "2026-12-17T20:46:43+00:00",
+    "fetched_at": "2026-12-17T23:56:10+00:00",
     "data": {
       "symbol": "USDKRW",
       "price": 1344.58,
@@ -14960,19 +14960,19 @@
     }
   },
   "krx_quote": {
-    "fetched_at": "2026-12-17T20:46:43+00:00",
+    "fetched_at": "2026-12-17T23:56:10+00:00",
     "data": {
       "symbol": "000660",
       "name": "SK하이닉스",
-      "price": 1245000.0,
-      "previous_close_change": 69000.0,
-      "change_pct": 5.87,
-      "open": 1240000.0,
-      "high": 1245000.0,
-      "low": 1208000.0,
-      "volume": 2481166.0,
-      "market_status": "CLOSE",
-      "traded_at": "2026-12-17T20:00:00+09:00",
+      "price": 1224000.0,
+      "previous_close_change": 0.0,
+      "change_pct": 0.0,
+      "open": null,
+      "high": null,
+      "low": null,
+      "volume": null,
+      "market_status": "PREOPEN",
+      "traded_at": "2026-12-18T08:56:11.847911+09:00",
       "exchange": "KOSPI"
     }
   }
