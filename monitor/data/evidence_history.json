@@ -1165,14 +1165,14 @@
   },
   {
     "date": "2026-12-22",
-    "generated_at": "2026-12-22T18:07:27+00:00",
+    "generated_at": "2026-12-22T22:58:25+00:00",
     "price": 1170000.0,
     "status_counts": {
-      "alert": 6,
+      "alert": 5,
       "watch": 7,
-      "neutral": 1,
+      "neutral": 2,
       "support": 4
     },
-    "adr_premium_pct": 41.72
+    "adr_premium_pct": 43.43
   }
 ]
