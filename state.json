@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T17:44:29+00:00",
-  "generated_at_seoul": "2026-12-30T02:44:29+09:00",
+  "generated_at": "2026-12-29T22:52:36+00:00",
+  "generated_at_seoul": "2026-12-30T07:52:36+09:00",
   "trigger": "github-actions",
   "summary": {
     "status_counts": {
       "alert": 4,
-      "watch": 8,
-      "neutral": 2,
+      "watch": 7,
+      "neutral": 3,
       "support": 4
     },
     "headline": "存在需处理的警戒信号",
@@ -85,11 +85,11 @@
     "adr": {
       "symbol": "SKHY",
       "name": "SK hynix Inc. ADR",
-      "price": 117.56,
-      "change": -3.92,
-      "change_pct": -3.23,
-      "traded_at": "2026-12-29T12:44:28-05:00",
-      "market_status": "OPEN",
+      "price": 117.32,
+      "change": -4.16,
+      "change_pct": -3.42,
+      "traded_at": "2026-12-29T16:00:00-05:00",
+      "market_status": "CLOSE",
       "exchange": "NASDAQ Stock Exchange",
       "delay_name": "실시간"
     },
@@ -100,39 +100,39 @@
       "base": "USD"
     },
     "adr_parity_usd": 86.83,
-    "adr_premium_pct": 35.38,
-    "adr_premium_change_pct_points": -5.74,
-    "overnight_spread_pct_points": -5.17,
+    "adr_premium_pct": 35.11,
+    "adr_premium_change_pct_points": -0.27,
+    "overnight_spread_pct_points": -5.36,
     "nvidia": {
       "symbol": "NVDA",
       "name": "Nvidia Corp",
-      "price": 140.25,
-      "change": -1.6,
-      "change_pct": -1.13,
-      "traded_at": "2026-12-29T12:44:28-05:00",
-      "market_status": "OPEN",
+      "price": 140.11,
+      "change": -1.74,
+      "change_pct": -1.23,
+      "traded_at": "2026-12-29T16:00:00-05:00",
+      "market_status": "CLOSE",
       "exchange": "NASDAQ Stock Exchange",
       "delay_name": "실시간"
     },
     "micron": {
       "symbol": "MU",
       "name": "Micron Technology  Inc",
-      "price": 718.66,
-      "change": -27.61,
-      "change_pct": -3.7,
-      "traded_at": "2026-12-29T12:44:28-05:00",
-      "market_status": "OPEN",
+      "price": 712.35,
+      "change": -33.91,
+      "change_pct": -4.54,
+      "traded_at": "2026-12-29T16:00:00-05:00",
+      "market_status": "CLOSE",
       "exchange": "NASDAQ Stock Exchange",
       "delay_name": "실시간"
     },
     "sox": {
       "symbol": ".SOX",
       "name": "PHLX SEMICONDUCTOR S",
-      "price": 9683.72,
-      "change": -141.36,
-      "change_pct": -1.44,
-      "traded_at": "2026-12-29T12:44:28-05:00",
-      "market_status": "OPEN",
+      "price": 9634.8,
+      "change": -190.28,
+      "change_pct": -1.94,
+      "traded_at": "2026-12-29T17:15:59-05:00",
+      "market_status": "CLOSE",
       "exchange": "NASDAQ Stock Exchange",
       "delay_name": "실시간"
     },
@@ -189,8 +189,8 @@
       "status": "watch",
       "counts": {
         "alert": 0,
-        "watch": 2,
-        "neutral": 0,
+        "watch": 1,
+        "neutral": 1,
         "support": 0
       },
       "signal_count": 2
@@ -313,9 +313,9 @@
       "id": "adr_premium",
       "pillar": "cross_market",
       "label": "ADR相对韩股平价",
-      "value": 35.3842,
-      "display": "+35.4%",
-      "status": "watch",
+      "value": 35.1078,
+      "display": "+35.1%",
+      "status": "neutral",
       "threshold": "正股视角：折价超过5%或单次溢价收窄3个百分点时注意；折价10%以上警戒",
       "interpretation": "按1股普通股对应10份ADS换算。正溢价仅表示美国时段需求或时差，不是韩股的直接下跌信号。"
     },
@@ -323,8 +323,8 @@
       "id": "overnight_lead",
       "pillar": "cross_market",
       "label": "ADR美国时段方向",
-      "value": -3.23,
-      "display": "-3.2%",
+      "value": -3.42,
+      "display": "-3.4%",
       "status": "watch",
       "threshold": "ADR日跌幅超过5%触发次日韩股压力警戒；上涨3%以上为正向线索",
       "interpretation": "不再用未同步的韩美“同日涨跌差”直接判断，只把ADR自身在韩国收盘后的方向作为领先线索。"
@@ -333,8 +333,8 @@
       "id": "us_semis_breadth",
       "pillar": "ai_memory_cycle",
       "label": "美股AI与存储代理",
-      "value": -2.09,
-      "display": "-2.09%",
+      "value": -2.57,
+      "display": "-2.57%",
       "status": "watch",
       "threshold": "MU、NVDA和SOX平均日跌幅超过3%触发警戒",
       "interpretation": "用跨市场同行捕捉韩国收盘后的产业风险变化。"
@@ -3178,15 +3178,15 @@
       },
       {
         "date": "2026-12-29",
-        "generated_at": "2026-12-29T17:44:29+00:00",
+        "generated_at": "2026-12-29T22:52:36+00:00",
         "price": 1156000.0,
         "status_counts": {
           "alert": 4,
-          "watch": 8,
-          "neutral": 2,
+          "watch": 7,
+          "neutral": 3,
           "support": 4
         },
-        "adr_premium_pct": 35.38
+        "adr_premium_pct": 35.11
       }
     ]
   },
@@ -3424,47 +3424,47 @@
     "sources": {
       "fx": {
         "status": "fresh",
-        "fetched_at": "2026-12-29T17:44:27+00:00",
-        "error": null
-      },
-      "sox": {
-        "status": "fresh",
-        "fetched_at": "2026-12-29T17:44:27+00:00",
+        "fetched_at": "2026-12-29T22:52:35+00:00",
         "error": null
       },
       "adr": {
         "status": "fresh",
-        "fetched_at": "2026-12-29T17:44:27+00:00",
-        "error": null
-      },
-      "micron": {
-        "status": "fresh",
-        "fetched_at": "2026-12-29T17:44:27+00:00",
+        "fetched_at": "2026-12-29T22:52:35+00:00",
         "error": null
       },
       "nvidia": {
         "status": "fresh",
-        "fetched_at": "2026-12-29T17:44:27+00:00",
+        "fetched_at": "2026-12-29T22:52:35+00:00",
+        "error": null
+      },
+      "micron": {
+        "status": "fresh",
+        "fetched_at": "2026-12-29T22:52:35+00:00",
+        "error": null
+      },
+      "sox": {
+        "status": "fresh",
+        "fetched_at": "2026-12-29T22:52:35+00:00",
         "error": null
       },
       "krx_quote": {
         "status": "fresh",
-        "fetched_at": "2026-12-29T17:44:27+00:00",
+        "fetched_at": "2026-12-29T22:52:35+00:00",
         "error": null
       },
       "samsung_history": {
         "status": "fresh",
-        "fetched_at": "2026-12-29T17:44:27+00:00",
-        "error": null
-      },
-      "krx_history": {
-        "status": "fresh",
-        "fetched_at": "2026-12-29T17:44:27+00:00",
+        "fetched_at": "2026-12-29T22:52:35+00:00",
         "error": null
       },
       "kospi_history": {
         "status": "fresh",
-        "fetched_at": "2026-12-29T17:44:27+00:00",
+        "fetched_at": "2026-12-29T22:52:35+00:00",
+        "error": null
+      },
+      "krx_history": {
+        "status": "fresh",
+        "fetched_at": "2026-12-29T22:52:35+00:00",
         "error": null
       }
     },
