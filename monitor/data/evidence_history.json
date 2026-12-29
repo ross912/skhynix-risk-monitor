@@ -1213,14 +1213,14 @@
   },
   {
     "date": "2026-12-29",
-    "generated_at": "2026-12-29T02:32:54+00:00",
-    "price": 1168000.0,
+    "generated_at": "2026-12-29T09:55:55+00:00",
+    "price": 1153000.0,
     "status_counts": {
       "alert": 4,
-      "watch": 8,
-      "neutral": 2,
+      "watch": 7,
+      "neutral": 3,
       "support": 4
     },
-    "adr_premium_pct": 39.31
+    "adr_premium_pct": 41.12
   }
 ]
