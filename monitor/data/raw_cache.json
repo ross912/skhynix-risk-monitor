@@ -1,62 +1,62 @@
 {
   "sox": {
-    "fetched_at": "2026-12-31T11:36:36+00:00",
+    "fetched_at": "2026-12-31T18:59:07+00:00",
     "data": {
       "symbol": ".SOX",
       "name": "PHLX SEMICONDUCTOR S",
-      "price": 9491.35,
-      "change": -143.45,
-      "change_pct": -1.49,
-      "traded_at": "2026-12-30T17:15:59-05:00",
-      "market_status": "CLOSE",
+      "price": 9276.87,
+      "change": -214.48,
+      "change_pct": -2.26,
+      "traded_at": "2026-12-31T13:59:08-05:00",
+      "market_status": "OPEN",
       "exchange": "NASDAQ Stock Exchange",
       "delay_name": "실시간"
     }
   },
   "micron": {
-    "fetched_at": "2026-12-31T11:36:36+00:00",
+    "fetched_at": "2026-12-31T18:59:07+00:00",
     "data": {
       "symbol": "MU",
       "name": "Micron Technology  Inc",
-      "price": 698.22,
-      "change": -14.13,
-      "change_pct": -1.98,
-      "traded_at": "2026-12-30T16:00:00-05:00",
-      "market_status": "CLOSE",
+      "price": 678.88,
+      "change": -19.34,
+      "change_pct": -2.77,
+      "traded_at": "2026-12-31T13:59:08-05:00",
+      "market_status": "OPEN",
       "exchange": "NASDAQ Stock Exchange",
       "delay_name": "실시간"
     }
   },
   "adr": {
-    "fetched_at": "2026-12-31T11:36:36+00:00",
+    "fetched_at": "2026-12-31T18:59:07+00:00",
     "data": {
       "symbol": "SKHY",
       "name": "SK hynix Inc. ADR",
-      "price": 116.08,
-      "change": -1.24,
-      "change_pct": -1.06,
-      "traded_at": "2026-12-30T16:00:00-05:00",
-      "market_status": "CLOSE",
+      "price": 114.11,
+      "change": -1.98,
+      "change_pct": -1.7,
+      "traded_at": "2026-12-31T13:59:08-05:00",
+      "market_status": "OPEN",
       "exchange": "NASDAQ Stock Exchange",
       "delay_name": "실시간"
     }
   },
   "nvidia": {
-    "fetched_at": "2026-12-31T11:36:36+00:00",
+    "fetched_at": "2026-12-31T18:59:07+00:00",
     "data": {
       "symbol": "NVDA",
       "name": "Nvidia Corp",
-      "price": 136.67,
-      "change": -3.44,
-      "change_pct": -2.46,
-      "traded_at": "2026-12-30T16:00:00-05:00",
-      "market_status": "CLOSE",
+      "price": 134.16,
+      "change": -2.51,
+      "change_pct": -1.84,
+      "traded_at": "2026-12-31T13:59:06-05:00",
+      "market_status": "OPEN",
       "exchange": "NASDAQ Stock Exchange",
       "delay_name": "실시간"
     }
   },
   "samsung_history": {
-    "fetched_at": "2026-12-31T11:36:36+00:00",
+    "fetched_at": "2026-12-31T18:59:07+00:00",
     "data": [
       {
         "date": "20240614",
@@ -5021,7 +5021,7 @@
     ]
   },
   "krx_history": {
-    "fetched_at": "2026-12-31T11:36:36+00:00",
+    "fetched_at": "2026-12-31T18:59:07+00:00",
     "data": [
       {
         "date": "20240614",
@@ -9986,7 +9986,7 @@
     ]
   },
   "kospi_history": {
-    "fetched_at": "2026-12-31T11:36:36+00:00",
+    "fetched_at": "2026-12-31T18:59:07+00:00",
     "data": [
       {
         "date": "20240614",
@@ -14951,16 +14951,16 @@
     ]
   },
   "fx": {
-    "fetched_at": "2026-12-31T11:36:36+00:00",
+    "fetched_at": "2026-12-31T18:59:07+00:00",
     "data": {
       "symbol": "USDKRW",
-      "price": 1333.4,
-      "traded_at": "2026-12-30T16:00:00+00:00",
+      "price": 1328.35,
+      "traded_at": "2026-12-31T16:00:00+00:00",
       "base": "USD"
     }
   },
   "krx_quote": {
-    "fetched_at": "2026-12-31T11:36:36+00:00",
+    "fetched_at": "2026-12-31T18:59:07+00:00",
     "data": {
       "symbol": "000660",
       "name": "SK하이닉스",
