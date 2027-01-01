@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T00:00:19+00:00",
-  "generated_at_seoul": "2027-01-01T09:00:19+09:00",
+  "generated_at": "2027-01-01T05:55:53+00:00",
+  "generated_at_seoul": "2027-01-01T14:55:53+09:00",
   "trigger": "github-actions",
   "summary": {
     "status_counts": {
@@ -101,7 +101,7 @@
     },
     "adr_parity_usd": 84.99,
     "adr_premium_pct": 35.59,
-    "adr_premium_change_pct_points": 1.33,
+    "adr_premium_change_pct_points": -0.0,
     "overnight_spread_pct_points": 1.7,
     "nvidia": {
       "symbol": "NVDA",
@@ -3190,7 +3190,7 @@
       },
       {
         "date": "2026-12-30",
-        "generated_at": "2027-01-01T00:00:19+00:00",
+        "generated_at": "2027-01-01T05:55:53+00:00",
         "price": 1129000.0,
         "status_counts": {
           "alert": 4,
@@ -3436,47 +3436,47 @@
     "sources": {
       "fx": {
         "status": "fresh",
-        "fetched_at": "2027-01-01T00:00:18+00:00",
-        "error": null
-      },
-      "adr": {
-        "status": "fresh",
-        "fetched_at": "2027-01-01T00:00:18+00:00",
-        "error": null
-      },
-      "sox": {
-        "status": "fresh",
-        "fetched_at": "2027-01-01T00:00:18+00:00",
-        "error": null
-      },
-      "nvidia": {
-        "status": "fresh",
-        "fetched_at": "2027-01-01T00:00:18+00:00",
-        "error": null
-      },
-      "micron": {
-        "status": "fresh",
-        "fetched_at": "2027-01-01T00:00:18+00:00",
+        "fetched_at": "2027-01-01T05:55:52+00:00",
         "error": null
       },
       "krx_quote": {
         "status": "fresh",
-        "fetched_at": "2027-01-01T00:00:18+00:00",
+        "fetched_at": "2027-01-01T05:55:52+00:00",
+        "error": null
+      },
+      "micron": {
+        "status": "fresh",
+        "fetched_at": "2027-01-01T05:55:52+00:00",
+        "error": null
+      },
+      "adr": {
+        "status": "fresh",
+        "fetched_at": "2027-01-01T05:55:52+00:00",
+        "error": null
+      },
+      "sox": {
+        "status": "fresh",
+        "fetched_at": "2027-01-01T05:55:52+00:00",
+        "error": null
+      },
+      "nvidia": {
+        "status": "fresh",
+        "fetched_at": "2027-01-01T05:55:52+00:00",
         "error": null
       },
       "samsung_history": {
         "status": "fresh",
-        "fetched_at": "2027-01-01T00:00:18+00:00",
+        "fetched_at": "2027-01-01T05:55:52+00:00",
         "error": null
       },
       "krx_history": {
         "status": "fresh",
-        "fetched_at": "2027-01-01T00:00:18+00:00",
+        "fetched_at": "2027-01-01T05:55:52+00:00",
         "error": null
       },
       "kospi_history": {
         "status": "fresh",
-        "fetched_at": "2027-01-01T00:00:18+00:00",
+        "fetched_at": "2027-01-01T05:55:52+00:00",
         "error": null
       }
     },
